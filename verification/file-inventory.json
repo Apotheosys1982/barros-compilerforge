@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "scope": "Genesis content set plus two self/future-receipt exclusions. Publication readback appended separately.",
+  "scope": "Genesis documentation; previous content receipt is digest-bound. New closure receipt and inventory excluded from own digest; default recovered-checkout validation requires all files.",
   "expected_paths": [
     "AGENTS.md",
     "BLACKBOX.json",
@@ -19,6 +19,7 @@
     "experiments/fixtures.json",
     "interventions/CF-I-001.md",
     "interventions/README.md",
+    "receipts/GENESIS-CLOSURE.json",
     "receipts/GENESIS-DOCUMENT-VALIDATION.json",
     "receipts/GENESIS-RESEARCH.json",
     "receipts/PUBLICATION-READBACK.json",
@@ -152,6 +153,11 @@
       "path": "receipts/GENESIS-RESEARCH.json",
       "sha256": "cd68ed1186f3f656460f23ade386dbdcf3431beecca0145ce5dc53a28e8faba2",
       "bytes": 1079
+    },
+    {
+      "path": "receipts/PUBLICATION-READBACK.json",
+      "sha256": "c3641280ccc15610813181c2804701d1a2bafc8751ca4fd6962d283f701f9e20",
+      "bytes": 3186
     },
     {
       "path": "receipts/README.md",
@@ -315,13 +321,13 @@
     },
     {
       "path": "verification/validate_genesis.py",
-      "sha256": "03767447255eb2fe8cd875d211701c1d13b9d07bc67b39090beeb6f0ccf1f1ea",
-      "bytes": 6659
+      "sha256": "1bac72d01757386b09a6f4ebd2e18f8300919561197eaaa18b850d14fbcca580",
+      "bytes": 6951
     }
   ],
   "excluded_from_digest": [
     "verification/file-inventory.json",
-    "receipts/PUBLICATION-READBACK.json"
+    "receipts/GENESIS-CLOSURE.json"
   ],
-  "required_final_publication_receipt": "receipts/PUBLICATION-READBACK.json"
+  "required_final_publication_receipt": "receipts/GENESIS-CLOSURE.json"
 }

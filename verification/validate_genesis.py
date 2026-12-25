@@ -35,10 +35,10 @@ def pair_oracle(x):
         out.append({"pairs":pairs,"sum":sum(p[2] for p in pairs),"terminal_i":n})
         k=n
     return {"expected":out}
-def validate():
+def validate(prepublish=False):
     # Allow the two generated receipts and inventory during prepublish stage.
     deferred={"verification/file-inventory.json","receipts/GENESIS-DOCUMENT-VALIDATION.json",
-              "receipts/PUBLICATION-READBACK.json"}
+              "receipts/PUBLICATION-READBACK.json","receipts/GENESIS-CLOSURE.json"} if prepublish else set()
     files={p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.relative_to(ROOT).parts and "__pycache__" not in p.relative_to(ROOT).parts}
     required={"README.md","AGENTS.md","CHANGELOG.md","ROADMAP.md","BLACKBOX.json","UPSTREAM.md","CONTRIBUTING.md",
               "docs/ARCHITECTURE.md","docs/GOVERNANCE.md","docs/INTEGRATION-BOUNDARIES.md","docs/COMPETENCY-EVIDENCE.md",
@@ -81,6 +81,7 @@ def validate():
     box=load("BLACKBOX.json")
     check(box["experiments"]["compiler_runs"]==0 and box["experiments"]["benchmarks"]==0 and box["skills"]["qualified"]==0,"scope inflation")
     inv_path=ROOT/"verification/file-inventory.json"
+    check(inv_path.exists() or prepublish,"missing inventory")
     if inv_path.exists():
         inv=load("verification/file-inventory.json")
         names=set(inv["expected_paths"])
@@ -92,5 +93,7 @@ def validate():
             "relative_markdown_links_checked":links,"manifest_checked":inv_path.exists(),
             "compiler_runs":0,"benchmarks":0,"independent_acceptance":"pending"}
 if __name__=="__main__":
-    try: print(json.dumps(validate(),indent=2))
+    try:
+        check(len(sys.argv)==1 or sys.argv[1:]==["--prepublish"], "usage: validate_genesis.py [--prepublish]")
+        print(json.dumps(validate(prepublish="--prepublish" in sys.argv),indent=2))
     except Exception as exc: print("FAIL:",exc,file=sys.stderr); sys.exit(1)
