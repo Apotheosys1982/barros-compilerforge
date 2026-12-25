@@ -1,0 +1,61 @@
+{
+  "receipt_id": "CF-GENESIS-CLOSURE-001",
+  "work_order": "BRS-CF-GENESIS-002",
+  "recorded_utc": "2026-12-25T20:21:25.567Z",
+  "repo_commit": "8613ad6f83e99e6c55f17885ecd5fdef80c866bc",
+  "evidence_class": "documentation_verified",
+  "status": "pass",
+  "scope": "Readback of strict-validation content revision. This receipt is appended as a successor and does not contain its own commit hash.",
+  "prior_publication_receipt": "receipts/PUBLICATION-READBACK.json",
+  "source_refs": [
+    "verification/file-inventory.json",
+    "verification/validate_genesis.py",
+    "receipts/PUBLICATION-READBACK.json"
+  ],
+  "executed_commands": [
+    {
+      "command": "git -c credential.helper= clone --depth=1 <public repo> <fresh-directory>",
+      "exit_code": 0
+    },
+    {
+      "command": "python verification/validate_genesis.py --prepublish",
+      "exit_code": 0
+    },
+    {
+      "command": "python verification/validate_genesis.py (missing closure receipt negative control)",
+      "exit_code": 1
+    }
+  ],
+  "results": [
+    {
+      "test_id": "public-content-readback",
+      "expected": 54,
+      "observed": 54,
+      "status": "pass"
+    },
+    {
+      "test_id": "strict-default-missing-receipt",
+      "expected": "reject incomplete inventory",
+      "observed": "FAIL: inventory mismatch (expected failure)",
+      "status": "pass"
+    },
+    {
+      "test_id": "manifest",
+      "expected": "prepublish exact digests",
+      "observed": "checked",
+      "status": "pass"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "verification/file-inventory.json",
+      "sha256": "69635b8b003bdbe0a1c7be69e6b23f4efe6482af25b3db73990d0acddb9fee76"
+    }
+  ],
+  "limitations": [
+    "Documentation only; no Blood installation, execution, benchmark, build or deployment.",
+    "Independent simulated Council review remains pending; new public checkout is publication recovery on same managed host."
+  ],
+  "independent_review": "pending",
+  "operator_acceptance": "scope approved; final review pending"
+}
