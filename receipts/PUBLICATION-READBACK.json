@@ -1,0 +1,97 @@
+{
+  "receipt_id": "CF-GENESIS-PUBLICATION-001",
+  "work_order": "BRS-CF-GENESIS-002",
+  "recorded_utc": "2026-12-25T20:20:08.976Z",
+  "evidence_class": "documentation_verified",
+  "status": "pass",
+  "scope": "Public Genesis documentation content commit; not implementation or independent Council acceptance.",
+  "repository": "https://github.com/Apotheosys1982/barros-compilerforge",
+  "repo_commit": "c405b40d3a20a95e46b3da93fe49b0fafdae2d46",
+  "tree_sha": "c43217cbd56539d87b1465c118f550600cb382ea",
+  "upstream_commit": "f3fc22cb0beab5bef698feaf274a7d472deb61af",
+  "source_refs": [
+    "verification/file-inventory.json",
+    "receipts/GENESIS-DOCUMENT-VALIDATION.json",
+    "research/sources.json"
+  ],
+  "environment": {
+    "recovery": "Separate new public Git checkout; unauthenticated clone with credential helper disabled; same managed host; no earlier project cache used for documents"
+  },
+  "executed_commands": [
+    {
+      "command": "git -c credential.helper= clone --depth=1 <public repo> <new-directory>",
+      "exit_code": 0
+    },
+    {
+      "command": "git rev-parse HEAD; git ls-tree -r --name-only HEAD",
+      "exit_code": 0
+    },
+    {
+      "command": "python verification/validate_genesis.py",
+      "exit_code": 0
+    }
+  ],
+  "results": [
+    {
+      "test_id": "D7-public-ref",
+      "expected": "c405b40d3a20a95e46b3da93fe49b0fafdae2d46",
+      "observed": "c405b40d3a20a95e46b3da93fe49b0fafdae2d46",
+      "status": "pass"
+    },
+    {
+      "test_id": "D7-content-byte-equality",
+      "expected": 53,
+      "observed": 53,
+      "status": "pass"
+    },
+    {
+      "test_id": "D2-skills",
+      "expected": 15,
+      "observed": 15,
+      "status": "pass"
+    },
+    {
+      "test_id": "D3-source-rows",
+      "expected": 37,
+      "observed": 37,
+      "status": "pass"
+    },
+    {
+      "test_id": "D4-synthetic-oracle-sanity-only",
+      "expected": 27,
+      "observed": 27,
+      "status": "pass"
+    },
+    {
+      "test_id": "D6-relative-links",
+      "expected": 128,
+      "observed": 128,
+      "status": "pass"
+    },
+    {
+      "test_id": "D6-badge-endpoints-http-svg",
+      "expected": 5,
+      "observed": 5,
+      "status": "pass"
+    },
+    {
+      "test_id": "D8-independent-acceptance",
+      "expected": "independent review required",
+      "observed": "pending",
+      "status": "pending"
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "verification/file-inventory.json",
+      "sha256": "05feeda64034925574a8fb00cd30aa68e5841579ef872b046e37c6b5dcdaebdd"
+    }
+  ],
+  "limitations": [
+    "Readback is verification of the 53-file content commit; this successor receipt increases final inventory to 54, and its own commit is not self-identified.",
+    "No Blood install, execution, compiler tests, benchmarking, upstream patch or contribution, agent skill execution, production integration or independent Council acceptance.",
+    "Public Git recovery is document recovery on a new checkout, not compiler or independent clean-host recovery."
+  ],
+  "independent_review": "pending — verification/REVIEW-PACKET.md",
+  "operator_acceptance": "documentation scope authorized; no future implementation or release promotion"
+}
