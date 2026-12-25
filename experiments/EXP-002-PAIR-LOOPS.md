@@ -1,0 +1,9 @@
+# EXP-002 | Growing-bound pair loop correctness
+
+Pre-registered December 25, 2026. Status: proposed / no compiled test. Inspired by [upstream PR #4872](https://github.com/anomalyco/blood/pull/4872), not a copied reproduction or claim of independent failure. Prior versions reportedly returned wrong results with carried outer indices on nested pair loops; v0.0.23 reports a fix.
+
+Use [COMPUTATIONAL-CONTRACT.md](../specifications/COMPUTATIONAL-CONTRACT.md#exp-002-pairwise-distance--carried-loop) and [fixtures.json](fixtures.json). The integer squared distances permit exact comparison without floating-point tolerance. The carry test intentionally visits only the pairs specified by its carried index after each new bound; resetting is a separate control. Include empty, singleton, duplicate points, repeated and growing bounds. Capture pair count/order/sum/terminal index per round, not just total, to expose repeated indices.
+
+After operator authorization: implement independently in baseline and Blood; run v0.0.23 dev, release opt 0 and release as documented (verify actual flags), each native executable and optional freestanding module on supported host. Test a matching positive control, and if a separately approved historical environment exists, compare affected versions with isolated cache and exact reported status. Do not install vulnerable older builds for a mere badge. Inspect emitted IR only as supporting evidence and retain full original artifacts. A negative result on a new fixture does not imply upstream defect reproduced; missing historical negative evidence remains untested.
+
+A test is valid if expected pair traces, sums and counters match in every executed configuration, repeated runs yield same output and no host interactions. Failure blocks performance claims, preserves counterexample and links intervention. No assertion that this tests every optimizer edge or proves correctness. Here fixtures are synthetic design only.

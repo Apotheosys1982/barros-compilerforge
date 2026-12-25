@@ -1,0 +1,89 @@
+{
+  "receipt_id": "CF-GENESIS-DOC-001",
+  "work_order": "BRS-CF-GENESIS-002",
+  "recorded_utc": "2026-12-25T20:19:02.378Z",
+  "evidence_class": "documentation_verified",
+  "scope": "Local candidate content sanity check, no compiler/toolchain execution",
+  "status": "pass",
+  "checks": {
+    "required_file_structure": true,
+    "skill_specs": 15,
+    "source_records": 37,
+    "transaction_oracle_sanity_cases": 19,
+    "pair_loop_oracle_sanity_cases": 8,
+    "relative_markdown_links_checked": 128,
+    "badge_check": {
+      "method": "HTTPS response and SVG body inspection",
+      "count": 5,
+      "endpoints": [
+        {
+          "label": "Genesis v0.0.1",
+          "url": "https://img.shields.io/badge/Genesis-v0.0.1-15564e",
+          "target": "CHANGELOG.md",
+          "http": 200,
+          "content_type": "image/svg+xml;charset=utf-8",
+          "svg": true
+        },
+        {
+          "label": "Status Research",
+          "url": "https://img.shields.io/badge/Status-Research%20only-8a5f2a",
+          "target": "ROADMAP.md",
+          "http": 200,
+          "content_type": "image/svg+xml;charset=utf-8",
+          "svg": true
+        },
+        {
+          "label": "Blood v0.0.23",
+          "url": "https://img.shields.io/badge/Blood-v0.0.23-b32035",
+          "target": "https://github.com/anomalyco/blood/releases/tag/v0.0.23",
+          "http": 200,
+          "content_type": "image/svg+xml;charset=utf-8",
+          "svg": true
+        },
+        {
+          "label": "Skills 15 specified",
+          "url": "https://img.shields.io/badge/Agent%20skills-15%20specified-15564e",
+          "target": "skills/README.md",
+          "http": 200,
+          "content_type": "image/svg+xml;charset=utf-8",
+          "svg": true
+        },
+        {
+          "label": "Qualification Pending",
+          "url": "https://img.shields.io/badge/Compiler%20qualification-Pending-6b7280",
+          "target": "verification/ACCEPTANCE.md",
+          "http": 200,
+          "content_type": "image/svg+xml;charset=utf-8",
+          "svg": true
+        }
+      ]
+    }
+  },
+  "executed_commands": [
+    {
+      "command": "python verification/validate_genesis.py",
+      "exit_code": 0
+    }
+  ],
+  "results": [
+    {
+      "test_id": "D2-D4",
+      "expected": "document and fixture specification consistency",
+      "observed": "validator PASS_DOCUMENTATION_ONLY",
+      "status": "pass"
+    }
+  ],
+  "limitations": [
+    "No candidate compiler run or performance evaluation.",
+    "Synthetic fixture oracle sanity is documentation validation, not testing a Blood implementation.",
+    "Initial local check before generated publication receipt; final inventory/readback separately.",
+    "Not independent external Council acceptance."
+  ],
+  "source_refs": [
+    "verification/validate_genesis.py",
+    "research/sources.json",
+    "experiments/fixtures.json"
+  ],
+  "independent_review": "pending",
+  "operator_acceptance": "scope authorized; acceptance pending"
+}

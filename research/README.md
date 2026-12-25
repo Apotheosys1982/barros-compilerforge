@@ -1,0 +1,3 @@
+# Compiler intelligence
+
+Start with [subsystem map](BLOOD-SUBSYSTEM-MAP.md), [source records](sources.json), [language semantics](BLOOD-LANGUAGE-SEMANTICS.md), [release intelligence](BLOOD-RELEASE-INTELLIGENCE.md) and [open questions](OPEN-QUESTIONS.md). Pinned source was inspected by API at a single full commit; the source records include blob SHA, path, observed excerpt scope and inference boundary. This is a navigation map, not complete call-graph reconstruction or a proof that the entire upstream compiler works. No upstream code is vendored; read current pinned source before any engineering change.

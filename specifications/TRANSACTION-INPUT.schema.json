@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EXP-001 pure transaction input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "expected_qty",
+    "proposed_qty",
+    "revision",
+    "current_revision",
+    "approved",
+    "seen_ids"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]{1,64}$"
+    },
+    "expected_qty": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "proposed_qty": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "current_revision": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000000
+    },
+    "approved": {
+      "type": "boolean"
+    },
+    "seen_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_-]{1,64}$"
+      }
+    }
+  }
+}

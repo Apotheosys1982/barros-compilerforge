@@ -1,0 +1,687 @@
+{
+  "schema_version": "1.0",
+  "status": "synthetic_expected_values_not_compiler_execution",
+  "transaction": [
+    {
+      "id": "T01",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "ELIGIBLE_SIMULATION",
+        "eligible": true
+      },
+      "reason": "equal, current and approved"
+    },
+    {
+      "id": "T02",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 240,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "QUANTITY_MISMATCH",
+        "eligible": false
+      },
+      "reason": "mismatch"
+    },
+    {
+      "id": "T03",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 240,
+        "revision": 7,
+        "current_revision": 8,
+        "approved": false,
+        "seen_ids": [
+          "A1"
+        ]
+      },
+      "expected": {
+        "status": "DUPLICATE",
+        "eligible": false
+      },
+      "reason": "duplicate precedes all other semantic failures"
+    },
+    {
+      "id": "T04",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 240,
+        "revision": 7,
+        "current_revision": 8,
+        "approved": false,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "STALE_REVISION",
+        "eligible": false
+      },
+      "reason": "stale precedes mismatch and approval"
+    },
+    {
+      "id": "T05",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": false,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "APPROVAL_REQUIRED",
+        "eligible": false
+      },
+      "reason": "equal but unapproved"
+    },
+    {
+      "id": "T06",
+      "input": {
+        "id": "A1",
+        "expected_qty": 0,
+        "proposed_qty": 0,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "ELIGIBLE_SIMULATION",
+        "eligible": true
+      },
+      "reason": "zero boundary"
+    },
+    {
+      "id": "T07",
+      "input": {
+        "id": "A1",
+        "expected_qty": 1000000,
+        "proposed_qty": 1000000,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "ELIGIBLE_SIMULATION",
+        "eligible": true
+      },
+      "reason": "max boundary"
+    },
+    {
+      "id": "T08",
+      "input": {
+        "id": "A1",
+        "expected_qty": -1,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "negative"
+    },
+    {
+      "id": "T09",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 1000001,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "out of bounds"
+    },
+    {
+      "id": "T10",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": "24",
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "no string coercion"
+    },
+    {
+      "id": "T11",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": 1,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "not Boolean"
+    },
+    {
+      "id": "T12",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": [
+          "A1",
+          "A1"
+        ]
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "duplicate list entries invalid"
+    },
+    {
+      "id": "T13",
+      "input": {
+        "id": "",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "invalid ID"
+    },
+    {
+      "id": "T14",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": [],
+        "extra": "x"
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "unknown field"
+    },
+    {
+      "id": "T15",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24.5,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "fraction"
+    },
+    {
+      "id": "T16",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": [
+          "a1"
+        ]
+      },
+      "expected": {
+        "status": "ELIGIBLE_SIMULATION",
+        "eligible": true
+      },
+      "reason": "case-sensitive IDs"
+    },
+    {
+      "id": "T17",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "approved": null,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "null"
+    },
+    {
+      "id": "T18",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": "24",
+        "revision": 7,
+        "current_revision": 7,
+        "approved": true,
+        "seen_ids": [
+          "A1"
+        ]
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "invalid before duplicate"
+    },
+    {
+      "id": "T19",
+      "input": {
+        "id": "A1",
+        "expected_qty": 24,
+        "proposed_qty": 24,
+        "revision": 7,
+        "current_revision": 7,
+        "seen_ids": []
+      },
+      "expected": {
+        "status": "INVALID_INPUT",
+        "eligible": false
+      },
+      "reason": "required approved missing"
+    }
+  ],
+  "pair_loops": [
+    {
+      "id": "P01",
+      "input": {
+        "points": [],
+        "bounds": [
+          0,
+          0
+        ],
+        "mode": "carry"
+      },
+      "expected": [
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 0
+        },
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 0
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ]
+        ],
+        "bounds": [
+          0,
+          1,
+          1
+        ],
+        "mode": "carry"
+      },
+      "expected": [
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 0
+        },
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 1
+        },
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 1
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "bounds": [
+          2,
+          4
+        ],
+        "mode": "carry"
+      },
+      "expected": [
+        {
+          "pairs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "sum": 1,
+          "terminal_i": 2
+        },
+        {
+          "pairs": [
+            [
+              2,
+              3,
+              13
+            ]
+          ],
+          "sum": 13,
+          "terminal_i": 4
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "bounds": [
+          2,
+          4
+        ],
+        "mode": "reset"
+      },
+      "expected": [
+        {
+          "pairs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "sum": 1,
+          "terminal_i": 2
+        },
+        {
+          "pairs": [
+            [
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              0,
+              3,
+              9
+            ],
+            [
+              1,
+              2,
+              5
+            ],
+            [
+              1,
+              3,
+              4
+            ],
+            [
+              2,
+              3,
+              13
+            ]
+          ],
+          "sum": 36,
+          "terminal_i": 4
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "input": {
+        "points": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "bounds": [
+          3,
+          3
+        ],
+        "mode": "carry"
+      },
+      "expected": [
+        {
+          "pairs": [
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              2,
+              4
+            ]
+          ],
+          "sum": 8,
+          "terminal_i": 3
+        },
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 3
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "bounds": [
+          1,
+          3,
+          4
+        ],
+        "mode": "carry"
+      },
+      "expected": [
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 1
+        },
+        {
+          "pairs": [
+            [
+              1,
+              2,
+              5
+            ]
+          ],
+          "sum": 5,
+          "terminal_i": 3
+        },
+        {
+          "pairs": [],
+          "sum": 0,
+          "terminal_i": 4
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "bounds": [
+          4,
+          2
+        ],
+        "mode": "carry"
+      },
+      "expected_error": "INVALID_INPUT"
+    },
+    {
+      "id": "P08",
+      "input": {
+        "points": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "bounds": [
+          5
+        ],
+        "mode": "reset"
+      },
+      "expected_error": "INVALID_INPUT"
+    }
+  ]
+}

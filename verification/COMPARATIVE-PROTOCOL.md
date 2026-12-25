@@ -1,0 +1,12 @@
+# Comparative compiler qualification protocol
+
+This document specifies future execution only. Freeze operator-approved contract revision, source, oracle, test cases and stopping thresholds before candidate execution.
+
+1. **Provenance:** exact git SHA/dirty state, release asset verification, active compiler binary digest/version, linker/SDK, dependency manifests, flags, target triple, runtime and host resource limits. Use separate new cache and intentionally warm cache; actual cleanup is authorized only for isolated work.
+2. **Input/output gate:** independent reference and known answers; baseline/candidate/mode output comparison on every case; explicit failure controls. Report exact artifact and input digests, repeated invocations/state, errors and exit codes, no hidden model or network. Preserve failure before simplification. No result -> UNEXECUTED or BLOCKED, never PASS.
+3. **Timing protocol:** use same algorithm/semantics, inputs, clock, target/machine, representative work, optimization/settings, batching and repetitions; keep raw samples, medians, quantiles, dispersion. Randomize/interleave order or ABBA, baseline warmup and cold artifacts separately. Avoid changing workload in timed sample; verify checksums/outputs every run. If oversize or unsupported, stop.
+4. **Costs:** first setup/download/cache/disk, compilation/link, startup/instantiate, allocations/copy/interface round trips, warm compute and complete user workflow. Report raw and deterministic compressed size; no comparison to vendor benchmarks except contextual evidence. Record memory metric accurately (host process peak vs browser estimated memory).
+5. **Targets:** physical native ARM64 distinct from cross-compile/emulator; freestanding Wasm host-built module distinct from browser execution, offline reopen, and source compiler running in browser. Physical iPhone distinct from desktop or emulator. Document imports/exports and no unapproved host effects.
+6. **Decision:** if any correctness, approval, resource, dependency or provenance gate fails, hold. If accurate but no repeatably useful end-to-end benefit, research only. If beneficial, propose isolated adapter with new authority, rollback and acceptance. A measurement is a scoped result, not production certification.
+
+Use [receipt schema](../receipts/receipt-schema.json), [acceptance](ACCEPTANCE.md), and [interventions](../interventions/README.md). No trial run in Genesis.

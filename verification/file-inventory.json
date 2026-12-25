@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.0",
+  "scope": "Genesis content set plus two self/future-receipt exclusions. Publication readback appended separately.",
+  "expected_paths": [
+    "AGENTS.md",
+    "BLACKBOX.json",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "README.md",
+    "ROADMAP.md",
+    "UPSTREAM.md",
+    "docs/ARCHITECTURE.md",
+    "docs/COMPETENCY-EVIDENCE.md",
+    "docs/GOVERNANCE.md",
+    "docs/INTEGRATION-BOUNDARIES.md",
+    "experiments/EXP-001-TRANSACTION-KERNEL.md",
+    "experiments/EXP-002-PAIR-LOOPS.md",
+    "experiments/README.md",
+    "experiments/fixtures.json",
+    "interventions/CF-I-001.md",
+    "interventions/README.md",
+    "receipts/GENESIS-DOCUMENT-VALIDATION.json",
+    "receipts/GENESIS-RESEARCH.json",
+    "receipts/PUBLICATION-READBACK.json",
+    "receipts/README.md",
+    "receipts/receipt-schema.json",
+    "recovery/RECOVERY.md",
+    "research/BLOOD-LANGUAGE-SEMANTICS.md",
+    "research/BLOOD-RELEASE-INTELLIGENCE.md",
+    "research/BLOOD-SUBSYSTEM-MAP.md",
+    "research/OPEN-QUESTIONS.md",
+    "research/README.md",
+    "research/sources.json",
+    "skills/README.md",
+    "skills/arm64-qualification/SKILL.md",
+    "skills/blood-language-reconnaissance/SKILL.md",
+    "skills/compiler-architecture-mapping/SKILL.md",
+    "skills/compiler-bootstrap-qualification/SKILL.md",
+    "skills/compiler-diagnostic-analysis/SKILL.md",
+    "skills/compiler-optimization-qualification/SKILL.md",
+    "skills/compiler-regression-capture/SKILL.md",
+    "skills/compiler-security-review/SKILL.md",
+    "skills/differential-compiler-testing/SKILL.md",
+    "skills/engineering-provenance/SKILL.md",
+    "skills/independent-agent-recovery/SKILL.md",
+    "skills/intermediate-representation-analysis/SKILL.md",
+    "skills/registry.json",
+    "skills/upstream-contribution-preparation/SKILL.md",
+    "skills/upstream-version-intelligence/SKILL.md",
+    "skills/webassembly-qualification/SKILL.md",
+    "specifications/COMPUTATIONAL-CONTRACT.md",
+    "specifications/TRANSACTION-INPUT.schema.json",
+    "specifications/TRANSACTION-OUTPUT.schema.json",
+    "verification/ACCEPTANCE.md",
+    "verification/COMPARATIVE-PROTOCOL.md",
+    "verification/REVIEW-PACKET.md",
+    "verification/file-inventory.json",
+    "verification/validate_genesis.py"
+  ],
+  "sha256_entries": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "3edbb484eff9417e6dd7be1ef04497715c60262a68ab52065a94786a86da80e8",
+      "bytes": 3952
+    },
+    {
+      "path": "BLACKBOX.json",
+      "sha256": "ba0a38ce5bde20cc4704c29fae9aabcac2132fa83f597df4e8e5fc2259991019",
+      "bytes": 1877
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5e47f1f6c7ff23fb13a0e3a2e51b4ff3c8f4681ff80b07a43f2dabf41adf1cf7",
+      "bytes": 805
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "2449fcadc85d0c77a94d177d08838e4f73d71f15fa5e25ff287a33dce5787800",
+      "bytes": 1168
+    },
+    {
+      "path": "README.md",
+      "sha256": "ca02411e6c2d9b4d20f86dcc9ff1bc38a302ed345977e2c401a9f21fa08d7648",
+      "bytes": 4397
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "f637f3da858182973cee95d1f801de54da8019d48c09c3b4d2b47beda9b00ab9",
+      "bytes": 1662
+    },
+    {
+      "path": "UPSTREAM.md",
+      "sha256": "ecd1d13de944049e67587bd76f79c1b3fd747c9dfad70af74ed66034f97f3edd",
+      "bytes": 1926
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "2755161eed3b10a4193dfffb63b10ed6322cddb8231b65698a1afe32226933ca",
+      "bytes": 2513
+    },
+    {
+      "path": "docs/COMPETENCY-EVIDENCE.md",
+      "sha256": "7e4dfb4eacc232546ab80b62ba18d78fb1fa7214a941033d42453a522f950aeb",
+      "bytes": 1607
+    },
+    {
+      "path": "docs/GOVERNANCE.md",
+      "sha256": "5a255f2c4a07e6cd0717ab6a324f90a3f4933cecba5b9e858365eb22d60986ce",
+      "bytes": 2161
+    },
+    {
+      "path": "docs/INTEGRATION-BOUNDARIES.md",
+      "sha256": "3f7b1fcbddc0476364fb17e41dd4740f3858644fd88f64a234b7fde2de0f2b88",
+      "bytes": 2157
+    },
+    {
+      "path": "experiments/EXP-001-TRANSACTION-KERNEL.md",
+      "sha256": "9277cc6753f47fa58c1d53bf1737a00102f05dd2e707bb91447ad3b1be0eb6ba",
+      "bytes": 2540
+    },
+    {
+      "path": "experiments/EXP-002-PAIR-LOOPS.md",
+      "sha256": "22f6d337bd0a35a5497b3d23be52382124b72e1777356de5f9ca0e89c001daec",
+      "bytes": 1958
+    },
+    {
+      "path": "experiments/README.md",
+      "sha256": "e4788c3331dbe0f5e1234ec94f89f15280cde0423fc30e3d66221c100242ea83",
+      "bytes": 1099
+    },
+    {
+      "path": "experiments/fixtures.json",
+      "sha256": "6096aef0ab36ad0a06f0ebc22c07e217355c82fc908d2a855ccebf8c545a8d22",
+      "bytes": 12448
+    },
+    {
+      "path": "interventions/CF-I-001.md",
+      "sha256": "5d1289d297d0ee96e54223216feee3e80dca3546b35eed60f6d1769182245f5d",
+      "bytes": 1717
+    },
+    {
+      "path": "interventions/README.md",
+      "sha256": "4862531ab088b1ba90d3f2886ccd19c4000ee0cc6871cc0f80f89a0372bf730b",
+      "bytes": 648
+    },
+    {
+      "path": "receipts/GENESIS-DOCUMENT-VALIDATION.json",
+      "sha256": "e745191604d488f88b4f88c895044bc277d21d5b11d8a223368871f66648136f",
+      "bytes": 2977
+    },
+    {
+      "path": "receipts/GENESIS-RESEARCH.json",
+      "sha256": "cd68ed1186f3f656460f23ade386dbdcf3431beecca0145ce5dc53a28e8faba2",
+      "bytes": 1079
+    },
+    {
+      "path": "receipts/README.md",
+      "sha256": "3a1991d2271d87e89759298a9c1dc348cba189c0266ccac281053134d75d9676",
+      "bytes": 922
+    },
+    {
+      "path": "receipts/receipt-schema.json",
+      "sha256": "15f70ab9bbfedccba6140409ce670f3dcbc7a8e3aec763c049f0248b74f50396",
+      "bytes": 3227
+    },
+    {
+      "path": "recovery/RECOVERY.md",
+      "sha256": "cbf0f26a0f77798dd0c0130b684660f22d92de6609271de23207257b15dc1987",
+      "bytes": 2544
+    },
+    {
+      "path": "research/BLOOD-LANGUAGE-SEMANTICS.md",
+      "sha256": "faff59eca446344d94abc3e81b782d850e74203c574eb1c1d8f36bf9a4f8cb6f",
+      "bytes": 1840
+    },
+    {
+      "path": "research/BLOOD-RELEASE-INTELLIGENCE.md",
+      "sha256": "88b01e4fa9a2cac407dfd3757da5f850c2aa521857ba07319a13f5b0a0c81f60",
+      "bytes": 2786
+    },
+    {
+      "path": "research/BLOOD-SUBSYSTEM-MAP.md",
+      "sha256": "976a4b6f99fc353ba01f06afed7fd408df2f6e82b2d32ddff921aff2d1ae52ef",
+      "bytes": 11561
+    },
+    {
+      "path": "research/OPEN-QUESTIONS.md",
+      "sha256": "a7e1a18e506ffe8b6d2f7cf5aaa662db410127ba74badd09d7c8bff25feb964f",
+      "bytes": 1573
+    },
+    {
+      "path": "research/README.md",
+      "sha256": "30c55618209c5a734585ac20d6737b5fdfc0735f5b1f7000c005b990c0b077b4",
+      "bytes": 610
+    },
+    {
+      "path": "research/sources.json",
+      "sha256": "76a392e5ae722e04c894d0cb15e921bb16b0766133124c2346827aa653c72703",
+      "bytes": 22189
+    },
+    {
+      "path": "skills/README.md",
+      "sha256": "329971ad96f4831a0af93c5a0a6f265a7f15f4d8d64f870e61e0a06bfe447af8",
+      "bytes": 3385
+    },
+    {
+      "path": "skills/arm64-qualification/SKILL.md",
+      "sha256": "f9a82710a1fffa4d7e18cb1705a2853491d99a177e005d5b0bb4cef2baba2611",
+      "bytes": 2171
+    },
+    {
+      "path": "skills/blood-language-reconnaissance/SKILL.md",
+      "sha256": "5172f1f05f0fa9a58aa5b57f35b6a952e59dc92361d9772509b5ec9636c60094",
+      "bytes": 2100
+    },
+    {
+      "path": "skills/compiler-architecture-mapping/SKILL.md",
+      "sha256": "bb2bf395b8868e6a023e1703205c58e2458c73376f92514a1785a2c0044e4b31",
+      "bytes": 1901
+    },
+    {
+      "path": "skills/compiler-bootstrap-qualification/SKILL.md",
+      "sha256": "aac297b3c5a17d6c85282b6d20ad50bb8270f2795288cc4fbbbeea386c4d6f78",
+      "bytes": 2490
+    },
+    {
+      "path": "skills/compiler-diagnostic-analysis/SKILL.md",
+      "sha256": "02e5748cdba0d96340d85ef0b290f6c6141f0b44ee0bb7e2ac8bebd74f7269ad",
+      "bytes": 2013
+    },
+    {
+      "path": "skills/compiler-optimization-qualification/SKILL.md",
+      "sha256": "dca26120dd2cce7471782bbc86a90f2a713fd0040e687d121ad9975f30e77262",
+      "bytes": 2273
+    },
+    {
+      "path": "skills/compiler-regression-capture/SKILL.md",
+      "sha256": "badd74e4453bfe32836c36f5ba6faea27e402919258d57bbe2ed3599acb26e97",
+      "bytes": 2101
+    },
+    {
+      "path": "skills/compiler-security-review/SKILL.md",
+      "sha256": "1747d8ab10c9de46da54d683934a0ee87693e04e7209151e3a4502b6a2f84780",
+      "bytes": 2245
+    },
+    {
+      "path": "skills/differential-compiler-testing/SKILL.md",
+      "sha256": "b58d38be768a312dbb47b04c9177e6d2906b28a934ec493056cc8d28611af4aa",
+      "bytes": 2160
+    },
+    {
+      "path": "skills/engineering-provenance/SKILL.md",
+      "sha256": "71389df58b02e70a1355298cf80f0707ad886a908b00ab8d557d717d52627343",
+      "bytes": 2066
+    },
+    {
+      "path": "skills/independent-agent-recovery/SKILL.md",
+      "sha256": "2eb7890ea416dcda9c3a3c5044933ce83326a6df3097413ed04c554328d505f5",
+      "bytes": 2146
+    },
+    {
+      "path": "skills/intermediate-representation-analysis/SKILL.md",
+      "sha256": "195ecf3846f08198ed2c9c73ccf6cada5473aaa49dc516210fcf41a1392e97c1",
+      "bytes": 2162
+    },
+    {
+      "path": "skills/registry.json",
+      "sha256": "b102bc53c9feaea69b3232009e9b752e8a130eff6499cb6899db7f6cb6bcc07a",
+      "bytes": 8548
+    },
+    {
+      "path": "skills/upstream-contribution-preparation/SKILL.md",
+      "sha256": "cf13ef11e93175cd8422c7bab63a76b0b878313abc971e4e698f8d41f3a8a4b9",
+      "bytes": 2216
+    },
+    {
+      "path": "skills/upstream-version-intelligence/SKILL.md",
+      "sha256": "a296af3d9fe24a3afedbc91bbeee345e811d1d47b70f387a0ccc726e5c3b85ec",
+      "bytes": 1953
+    },
+    {
+      "path": "skills/webassembly-qualification/SKILL.md",
+      "sha256": "bcea978cabf9dfb5e562ce1bfe7c920477bbfc5763d97e16f52e5552c5d07d27",
+      "bytes": 2393
+    },
+    {
+      "path": "specifications/COMPUTATIONAL-CONTRACT.md",
+      "sha256": "dfe4cec1bf2ebb033bfaf70b0a93cab7d1b14712036ee45f57592b0ee0a50beb",
+      "bytes": 3411
+    },
+    {
+      "path": "specifications/TRANSACTION-INPUT.schema.json",
+      "sha256": "a05d35cd6987527ce30965bef1c0da7f68b3861d136039ab9572458a98ac33a2",
+      "bytes": 1024
+    },
+    {
+      "path": "specifications/TRANSACTION-OUTPUT.schema.json",
+      "sha256": "e1cf523b436b45bfbf5c19849b5729eec2b81e336b29c82a8a68ed123f70a605",
+      "bytes": 782
+    },
+    {
+      "path": "verification/ACCEPTANCE.md",
+      "sha256": "a6d24e2a3514ef208e89b43501384e34b8d6eba103a31bcf11f07baa38228cf1",
+      "bytes": 2496
+    },
+    {
+      "path": "verification/COMPARATIVE-PROTOCOL.md",
+      "sha256": "5c5c02a95d7a7babde1d3bd1e5a53237bd9581d62927645fea0d6ff028520e25",
+      "bytes": 2431
+    },
+    {
+      "path": "verification/REVIEW-PACKET.md",
+      "sha256": "dcd86aabcec922ce03785f873ada961c1095bd753a1f5b1e1cd996786df9b97c",
+      "bytes": 1618
+    },
+    {
+      "path": "verification/validate_genesis.py",
+      "sha256": "03767447255eb2fe8cd875d211701c1d13b9d07bc67b39090beeb6f0ccf1f1ea",
+      "bytes": 6659
+    }
+  ],
+  "excluded_from_digest": [
+    "verification/file-inventory.json",
+    "receipts/PUBLICATION-READBACK.json"
+  ],
+  "required_final_publication_receipt": "receipts/PUBLICATION-READBACK.json"
+}

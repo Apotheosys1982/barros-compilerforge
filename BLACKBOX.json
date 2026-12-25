@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "project": "BARROS CompilerForge",
+  "work_order": "BRS-CF-GENESIS-002",
+  "version": "0.0.1",
+  "date": "2026-12-25",
+  "authority": "John P. Barros III",
+  "execution": "TERMINUS",
+  "review": "Simulated Joint Council and Technical Panel approved research/documentation; independent acceptance pending",
+  "status": "GENESIS_DOCUMENTATION_ONLY",
+  "upstream": {
+    "repository": "https://github.com/anomalyco/blood",
+    "tag": "v0.0.23",
+    "commit": "f3fc22cb0beab5bef698feaf274a7d472deb61af",
+    "tree": "1837bf45c5913f4dbf947c8503bcf0dd1540f6aa",
+    "observed_files": 37,
+    "source_register": "research/sources.json",
+    "release_intelligence": "research/BLOOD-RELEASE-INTELLIGENCE.md",
+    "license": "MIT upstream, attribution in UPSTREAM.md"
+  },
+  "skills": {
+    "count": 15,
+    "registry": "skills/registry.json",
+    "specified": 15,
+    "installed": 0,
+    "executed": 0,
+    "qualified": 0,
+    "independently_accepted": 0
+  },
+  "experiments": {
+    "proposed": 2,
+    "synthetic_cases": 27,
+    "compiler_runs": 0,
+    "benchmarks": 0,
+    "implementation_changes": 0,
+    "results": []
+  },
+  "documentation_checks": {
+    "inventory": "verification/file-inventory.json",
+    "local_validation": "receipts/GENESIS-DOCUMENT-VALIDATION.json",
+    "publication_readback": "receipts/PUBLICATION-READBACK.json (post-publication receipt; first content commit cannot include own SHA)",
+    "badge_endpoints_observed_http_200_svg": 5
+  },
+  "boundaries": [
+    "No compiler installed or run; no upstream files modified",
+    "No new compiler implementation, native/Wasm, physical device, performance or production qualification",
+    "No external upstream contribution, private correspondence, internal memo or credentials published",
+    "Independent acceptance pending"
+  ],
+  "next_review": "verification/REVIEW-PACKET.md"
+}

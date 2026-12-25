@@ -1,0 +1,26 @@
+{
+  "receipt_id": "CF-GENESIS-RESEARCH-001",
+  "work_order": "BRS-CF-GENESIS-002",
+  "recorded_utc": "2026-12-25T20:18:05.781Z",
+  "repo_commit": null,
+  "upstream_commit": "f3fc22cb0beab5bef698feaf274a7d472deb61af",
+  "evidence_class": "source_observed",
+  "status": "partial",
+  "scope": "Pinned public upstream source/release reconnaissance; opening excerpts and relevant directory listings. Source register is a navigation map.",
+  "source_refs": [
+    "../research/sources.json",
+    "../research/BLOOD-RELEASE-INTELLIGENCE.md",
+    "https://github.com/anomalyco/blood/releases/tag/v0.0.23"
+  ],
+  "environment": null,
+  "executed_commands": [],
+  "results": [],
+  "artifacts": [],
+  "limitations": [
+    "No full call graph or whole-compiler audit.",
+    "No Blood installer, compiler execution, source changes, tests or benchmarks.",
+    "Source and release observations, not independent reproductions."
+  ],
+  "independent_review": "pending",
+  "operator_acceptance": "documentation scope authorized; independent review and acceptance of future implementation pending"
+}

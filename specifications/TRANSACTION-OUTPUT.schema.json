@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EXP-001 pure simulated result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "status",
+    "eligible"
+  ],
+  "properties": {
+    "status": {
+      "enum": [
+        "INVALID_INPUT",
+        "DUPLICATE",
+        "STALE_REVISION",
+        "QUANTITY_MISMATCH",
+        "APPROVAL_REQUIRED",
+        "ELIGIBLE_SIMULATION"
+      ]
+    },
+    "eligible": {
+      "type": "boolean"
+    }
+  },
+  "if": {
+    "properties": {
+      "status": {
+        "const": "ELIGIBLE_SIMULATION"
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "eligible": {
+        "const": true
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "eligible": {
+        "const": false
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CompilerForge evidence receipt",
+  "type": "object",
+  "required": [
+    "receipt_id",
+    "work_order",
+    "recorded_utc",
+    "evidence_class",
+    "status",
+    "scope",
+    "source_refs",
+    "executed_commands",
+    "results",
+    "limitations",
+    "independent_review",
+    "operator_acceptance"
+  ],
+  "properties": {
+    "receipt_id": {
+      "type": "string"
+    },
+    "work_order": {
+      "type": "string"
+    },
+    "recorded_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "repo_commit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "upstream_commit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_class": {
+      "enum": [
+        "source_observed",
+        "upstream_reported",
+        "proposed",
+        "documentation_verified",
+        "candidate_implemented",
+        "behavior_qualified",
+        "independently_accepted",
+        "operator_accepted"
+      ]
+    },
+    "status": {
+      "enum": [
+        "pass",
+        "fail",
+        "pending",
+        "blocked",
+        "not_run",
+        "partial"
+      ]
+    },
+    "scope": {
+      "type": "string"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "environment": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "executed_commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "command",
+          "exit_code"
+        ],
+        "properties": {
+          "command": {
+            "type": "string"
+          },
+          "exit_code": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "stdout_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "stderr_sha256": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "test_id",
+          "expected",
+          "observed",
+          "status"
+        ],
+        "properties": {
+          "test_id": {
+            "type": "string"
+          },
+          "expected": {},
+          "observed": {},
+          "status": {
+            "enum": [
+              "pass",
+              "fail",
+              "pending",
+              "not_run",
+              "blocked"
+            ]
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "sha256"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "independent_review": {
+      "type": "string"
+    },
+    "operator_acceptance": {
+      "type": "string"
+    }
+  }
+}
